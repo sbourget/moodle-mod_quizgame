@@ -14,7 +14,7 @@ To install, go to the [Quizventure page](https://moodle.org/plugins/view.php?plu
 Alternatively, to install from [github](https://github.com/xow/moodle-mod_quizgame) click "Download ZIP" on the right, then extract the contents into mod/quizgame.
 Login to your moodle site as admin, go to Site Administration -> Notifications and follow the prompts
 
-This version of the plugin works with Moodle 4.0 and later.
+This version of the plugin works with Moodle 5.0 and later.
 
 Details and Setup
 =================
